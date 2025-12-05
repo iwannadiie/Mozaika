@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\batchcalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:batchcalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\batchcalculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:batchcalculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\batchcalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:batchcalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46822724-BF87-4445-BB6F-C1F73CDDF0D4}|..\\UnitTestProject1\\UnitTestProject1.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E996C3BE-716E-455F-9752-B160AFA10B36}|..\\UnitTestProject2\\UnitTestProject2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\unittestproject2\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\productioncalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:productioncalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\warehouseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:warehouseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\warehouseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:warehouseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\productioncalculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:productioncalculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\warehouseform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:warehouseform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\suppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:suppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\productiomcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:productiomcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\productioncalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:productioncalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\materialsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:materialsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|d:\\4 \u043A\u0443\u0440\u0441\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u044F\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\windowsformsapp2\\materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{411D4018-EA78-4DCB-96EE-897EE62293C8}|WindowsFormsApp2.csproj|solutionrelative:materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BatchCalculationForm.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\BatchCalculationForm.cs",
+              "RelativeDocumentMoniker": "BatchCalculationForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\BatchCalculationForm.cs",
+              "RelativeToolTip": "BatchCalculationForm.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:00:51.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BatchCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\BatchCalculationForm.cs",
+              "RelativeDocumentMoniker": "BatchCalculationForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\BatchCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BatchCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:00:39.206Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\UnitTestProject1\\UnitTest1.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "..\\UnitTestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:12:14.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\UnitTestProject2\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\UnitTestProject2\\UnitTest1.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\UnitTestProject2\\UnitTest1.cs",
+              "RelativeToolTip": "..\\UnitTestProject2\\UnitTest1.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAUwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:18:52.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BatchCalculationForm.Designer.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\BatchCalculationForm.Designer.cs",
+              "RelativeDocumentMoniker": "BatchCalculationForm.Designer.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\BatchCalculationForm.Designer.cs",
+              "RelativeToolTip": "BatchCalculationForm.Designer.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAYwAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:00:43.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:57:16.226Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MaterialsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MaterialsForm.cs",
+              "RelativeDocumentMoniker": "MaterialsForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MaterialsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MaterialsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:59:48.435Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductionCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\ProductionCalculationForm.cs",
+              "RelativeDocumentMoniker": "ProductionCalculationForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\ProductionCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ProductionCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:03:14.036Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\SuppliersForm.cs",
+              "RelativeDocumentMoniker": "SuppliersForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:05:26.156Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WarehouseForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\WarehouseForm.cs",
+              "RelativeDocumentMoniker": "WarehouseForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\WarehouseForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WarehouseForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:09:41.987Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WarehouseForm.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\WarehouseForm.cs",
+              "RelativeDocumentMoniker": "WarehouseForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\WarehouseForm.cs",
+              "RelativeToolTip": "WarehouseForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:10:03.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductionCalculationForm.Designer.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\ProductionCalculationForm.Designer.cs",
+              "RelativeDocumentMoniker": "ProductionCalculationForm.Designer.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\ProductionCalculationForm.Designer.cs",
+              "RelativeToolTip": "ProductionCalculationForm.Designer.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAQwCABAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:03:17.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WarehouseForm.Designer.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\WarehouseForm.Designer.cs",
+              "RelativeDocumentMoniker": "WarehouseForm.Designer.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\WarehouseForm.Designer.cs",
+              "RelativeToolTip": "WarehouseForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:09:46.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAQwLcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:58:25.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SuppliersForm.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\SuppliersForm.cs",
+              "RelativeDocumentMoniker": "SuppliersForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\SuppliersForm.cs",
+              "RelativeToolTip": "SuppliersForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:05:46.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SuppliersForm.Designer.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\SuppliersForm.Designer.cs",
+              "RelativeDocumentMoniker": "SuppliersForm.Designer.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\SuppliersForm.Designer.cs",
+              "RelativeToolTip": "SuppliersForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:05:32.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:04:27.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductiomCalculator.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\ProductiomCalculator.cs",
+              "RelativeDocumentMoniker": "ProductiomCalculator.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\ProductiomCalculator.cs",
+              "RelativeToolTip": "ProductiomCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:04:13.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductionCalculationForm.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\ProductionCalculationForm.cs",
+              "RelativeDocumentMoniker": "ProductionCalculationForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\ProductionCalculationForm.cs",
+              "RelativeToolTip": "ProductionCalculationForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:03:32.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MaterialsForm.Designer.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MaterialsForm.Designer.cs",
+              "RelativeDocumentMoniker": "MaterialsForm.Designer.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MaterialsForm.Designer.cs",
+              "RelativeToolTip": "MaterialsForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:59:51.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAvwBcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:59:10.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MaterialsForm.cs",
+              "DocumentMoniker": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MaterialsForm.cs",
+              "RelativeDocumentMoniker": "MaterialsForm.cs",
+              "ToolTip": "D:\\4 \u043A\u0443\u0440\u0441\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u044F\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\WindowsFormsApp2\\MaterialsForm.cs",
+              "RelativeToolTip": "MaterialsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:00:00.614Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 272,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{605322a2-17ae-43f4-b60f-766556e46c87}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

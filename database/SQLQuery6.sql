@@ -1,0 +1,15 @@
+CREATE TABLE Продукция (
+    ID_продукции INT IDENTITY(1, 1) PRIMARY KEY,
+    Артикул NVARCHAR(50) NOT NULL UNIQUE,
+    Тип NVARCHAR(150) NOT NULL, 
+    Наименование NVARCHAR(255) NOT NULL,
+    Описание NVARCHAR(MAX), 
+    Минимальная_стоимость_для_партнера DECIMAL(15, 2) NOT NULL,
+    Длина_упаковки DECIMAL(8, 2), 
+    Ширина_упаковки DECIMAL(8, 2), 
+    Высота_упаковки DECIMAL(8, 2), 
+    Вес_без_упаковки DECIMAL(8, 2), 
+    Вес_с_упаковкой DECIMAL(8, 2), 
+    Время_изготовления INT, 
+    Себестоимость DECIMAL(15, 2), 
+);
